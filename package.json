@@ -1,0 +1,17 @@
+{
+  "name": "rn-offline-queue",
+  "version": "0.1.0",
+  "description": "Persistent offline queue for React Native: survives restarts, retries with backoff when back online, idempotency keys",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
