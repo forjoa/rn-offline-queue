@@ -5,6 +5,15 @@
 A persistent **offline queue for React Native**: actions taken without signal (send a message, save a form, log a
 workout) are stored first and delivered when the network comes back, even if the app was killed in between.
 
+## Install
+
+```bash
+npm i github:forjoa/rn-offline-queue
+```
+
+Ships TypeScript sources (`exports` points at `src/index.ts`), which Vite, Next.js, Expo/Metro, tsx and Bun compile
+directly. Try it in the [playground](https://llm-toolkit-playground.vercel.app).
+
 ```ts
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import NetInfo from "@react-native-community/netinfo";
